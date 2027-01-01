@@ -1,0 +1,17 @@
+{
+  "version": "2.1.0",
+  "tag": "v2.1.0",
+  "commit": "7368801f9a17392439352c3f926ea43a2b19753d",
+  "zip": "v2.1.0/fpvos-mod.zip",
+  "sha256": "7e3a9a08801cecae82289e398e391310f487fb9e957bc260d43f32d9cf5dc9ef",
+  "size": 327802,
+  "api": "2.0",
+  "engine": "luau",
+  "devices": [
+    "soc:rk3568"
+  ],
+  "socs": [
+    "rk3568"
+  ],
+  "date": "2027-01-01"
+}
